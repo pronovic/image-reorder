@@ -1,3 +1,7 @@
+Version 0.5.4     unreleased
+
+	* Move to @v11 of shared workflows to handle MacOS runner capacity limits.
+
 Version 0.5.3     28 Oct 2026
 
 	* Update pillow to address multiple critical and high CVEs.
